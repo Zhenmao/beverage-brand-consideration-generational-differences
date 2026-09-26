@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beverage Brand Consideration Generational Differences</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1
+        >Beverage Brand Consideration <br />
+        Generational Differences</h1
+      >
+      <div class="chat-bubble">
+        Consideration: When you are in the market next to purchase beverages,
+        from which of the following would you consider purchasing?
+      </div>
+      <div class="form-field">
+        <input
+          type="checkbox"
+          id="showRefCheckbox"
+          class="form-checkbox"
+          checked
+        />
+        <label for="showRefCheckbox" class="form-label"
+          >Show sorted column values as reference markers</label
+        >
+      </div>
+      <div class="table-scroll" id="chart"></div>
+      <footer>
+        Source: YouGov BrandIndex
+        <a
+          href="https://yougov.com/en-us/articles/55414-us-beverage-rankings-2026"
+          target="_blank"
+          >Worth a sip: U.S. beverage rankings 2026</a
+        >
+        and
+        <a
+          href="https://yougov.com/en-us/articles/55454-us-beverage-rankings-generational-splits-2026"
+          target="_blank"
+          >Which beverage brands win with Gen Z, Millennials, Gen X, and Baby
+          Boomers+?</a
+        >
+      </footer>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
