@@ -64,8 +64,8 @@ export default function smallMultiplesBarChart({ el, data }) {
                 "width",
                 (d) =>
                   measureTextWidth(
-                    data.map((e) => e[d.name]),
-                    styles.font,
+                    data.map((e) => e[keyColumn]),
+                    `${styles.fontSize} ${styles.fontFamily}`,
                   ) + "px",
               )
               .append("span")
