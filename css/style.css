@@ -169,6 +169,14 @@ main > * + * {
   padding-block: 8px;
 }
 
+.small-multiples-bar-chart th:first-child,
+.small-multiples-bar-chart td:first-child {
+  position: sticky;
+  left: 0;
+  background-color: var(--color-background);
+  z-index: 1;
+}
+
 .small-multiples-bar-chart .bar {
   --bar-height: 20px;
   width: 100%;
